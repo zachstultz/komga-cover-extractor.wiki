@@ -17,15 +17,15 @@
 
 ## REMINDER 1: Don't forget to override settings.py in your docker config, otherwise it won't use your custom settings.py file!
 ### Docker Compose
-![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/ac709ffa-c92e-4ace-94c8-9f45cbf4ca76)
+```- /path/to/custom/settings.py:/app/settings.py:ro # optional (overrides default settings)```
 ### Docker Create
-![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/9326882b-1a80-4895-a6aa-158909655fef)
+```-v /path/to/custom/settings.py:/app/settings.py:ro `#optional` \```
 
 ## REMINDER 2: Don't forget to redirect the "logs" location in your docker config, otherwise the logs won't be kept outside the container!
 ### Docker Compose
-![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/065eba1c-7062-4963-97d5-53f1f64ba80d)
+```- /path/to/logs/storage/location:/app/logs # optional (if you want to store logs)```
 ### Docker Create
-![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/b8816202-fd8e-4f32-a759-dc39bb014661)
+```-v /path/to/logs/storage/location:/app/logs `#optional` \```
 
 
 
