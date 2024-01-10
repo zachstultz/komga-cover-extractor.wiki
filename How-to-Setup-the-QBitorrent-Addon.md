@@ -6,6 +6,9 @@
 ## 2. Set "Assign Category" in your rss feed to that category and set the "Add Paused" option to "Always".
 ![Screenshot 2024-01-10 at 12 09 05 PM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/78f002d2-4f96-4cf6-8b3d-40b47d821473)
 
-## 3. Fill out your connection details in settings.py:
+## 3. Enable ```uncheck_non_qbit_upgrades_toggle``` at the top of settings.py
+![Screenshot 2024-01-10 at 12 16 49 PM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/ff99473b-ab06-4551-9cd5-f0f58bba1117)
+
+## 4. Fill out your connection details at the bottom of settings.py:
 ![Screenshot 2024-01-10 at 11 57 12 AM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/4221210b-4e02-4897-acac-01917ceafacc)
 
