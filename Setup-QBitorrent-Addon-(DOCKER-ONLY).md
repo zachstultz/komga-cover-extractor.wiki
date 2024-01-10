@@ -7,16 +7,16 @@
 ### RSS > RSS Downloader > Download Rules > Rule Definition:
 ![Screenshot 2024-01-10 at 12 09 05 PM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/78f002d2-4f96-4cf6-8b3d-40b47d821473)
 
-## 3. Set ```uncheck_non_qbit_upgrades_toggle = True``` at the top of settings.py
+## 3. Set ```uncheck_non_qbit_upgrades_toggle = True``` at the top of [settings.py](https://github.com/zachstultz/komga-cover-extractor/blob/master/settings.py)
 ![Screenshot 2024-01-10 at 12 16 49 PM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/ff99473b-ab06-4551-9cd5-f0f58bba1117)
 
-## 4. Fill out your connection details at the bottom of settings.py:
+## 4. Fill out your connection details at the bottom of [settings.py](https://github.com/zachstultz/komga-cover-extractor/blob/master/settings.py):
 ![Screenshot 2024-01-10 at 11 57 12 AM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/4221210b-4e02-4897-acac-01917ceafacc)
 
 ## (OPTIONAL) 5. Set ```delete_unacceptable_torrent_titles_in_qbit = True``` if you want it to purge torrents whose titles contain an unacceptable keyword.
 ![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/866cc8f6-6840-40b1-90a3-5f236f4a0a74)
 
-## REMINDER: Don't forget to override settings.py in your docker config, otherwise it won't use your custom settings.py file!
+## REMINDER: Don't forget to override [settings.py](https://github.com/zachstultz/komga-cover-extractor/blob/master/settings.py) in your docker config, otherwise it won't use your custom settings.py file!
 ### Docker Compose
 ```- /path/to/custom/settings.py:/app/settings.py:ro # optional (overrides default settings)```
 ### Docker Create
