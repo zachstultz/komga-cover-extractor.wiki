@@ -4,6 +4,7 @@
 ![Screenshot 2024-01-10 at 11 49 31 AM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/2cc9310e-7524-4e70-9e64-4a51ed9863fa)
 
 ## 2. Set "Assign Category" in your RSS feed to the newly-created category and set the "Add Paused" option to "Always".
+### RSS > RSS Downloader > Download Rules > Rule Definition:
 ![Screenshot 2024-01-10 at 12 09 05 PM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/78f002d2-4f96-4cf6-8b3d-40b47d821473)
 
 ## 3. Set ```uncheck_non_qbit_upgrades_toggle = True``` at the top of settings.py
