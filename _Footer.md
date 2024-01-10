@@ -1,0 +1,1 @@
+- Don't forget to override settings.py in your docker config, otherwise it won't use your custom settings.py!
