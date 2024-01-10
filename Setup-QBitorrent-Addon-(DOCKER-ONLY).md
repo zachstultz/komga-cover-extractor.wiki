@@ -15,7 +15,7 @@
 ## (OPTIONAL) 5. Set ```delete_unacceptable_torrent_titles_in_qbit = True``` if you want it to purge torrents whose titles contain an unacceptable keyword.
 ![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/866cc8f6-6840-40b1-90a3-5f236f4a0a74)
 
-## REMEMBER: Don't forget to override settings.py in your docker config, otherwise it won't use your custom settings.py file!
-## REMEMBER: Don't forget to redirect the "logs" location in your docker config otherwise the logs won't be kept outside the container!
+## REMINDER 1. Don't forget to override settings.py in your docker config, otherwise it won't use your custom settings.py file!
+## REMINDER 2. Don't forget to redirect the "logs" location in your docker config, otherwise the logs won't be kept outside the container!
 
 
