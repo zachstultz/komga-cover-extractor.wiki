@@ -16,5 +16,6 @@
 ![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/866cc8f6-6840-40b1-90a3-5f236f4a0a74)
 
 ## REMEMBER: Don't forget to override settings.py in your docker config, otherwise it won't use your custom settings.py file!
+## REMEMBER: Don't forget to redirect the "logs" location in your docker config otherwise the logs won't be kept outside the container!
 
 
