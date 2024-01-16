@@ -13,6 +13,9 @@
 ## 4. Fill out your connection details at the bottom of [settings.py](https://github.com/zachstultz/komga-cover-extractor/blob/master/settings.py):
 ![Screenshot 2024-01-10 at 11 57 12 AM](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/4221210b-4e02-4897-acac-01917ceafacc)
 
+### In QBitorrent: Options > Web UI:
+![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/51bd1e68-5a69-4734-b882-1e37d41351ce)
+
 ## (OPTIONAL) 5. Set ```delete_unacceptable_torrent_titles_in_qbit = True``` if you want it to purge torrents whose titles contain an unacceptable keyword.
 ![image](https://github.com/zachstultz/komga-cover-extractor/assets/8385256/866cc8f6-6840-40b1-90a3-5f236f4a0a74)
 
